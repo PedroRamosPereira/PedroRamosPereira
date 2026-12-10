@@ -28,7 +28,8 @@
 ```text
 C:\Users\pedro.ramos> ls .\sobre-mim\
 Desenvolvo backend em Java e TypeScript.
-Hoje construo ferramentas com IA usando Claude Code e Jev.
+Hoje construo servidores MCP: ferramentas que dão a agentes de IA
+decisões com probabilidade e acesso às minhas notas.
 ```
 
 <div align="center">
@@ -38,8 +39,22 @@ Hoje construo ferramentas com IA usando Claude Code e Jev.
 
 ```text
 C:\Users\pedro.ramos> ls .\projetos\
-CHOOSE-MCP // SERVIDOR MCP · TYPESCRIPT
+
+CHOOSE-MCP // SERVIDOR MCP · TYPESCRIPT · NPM
+  O agente manda contexto, pergunta e opções. O choose devolve a
+  escolha, a probabilidade de cada opção e um alerta de incerteza.
+  Abaixo do limite de confiança, o agente para e pergunta antes de agir.
+  BACKENDS ..... LLM COMPATÍVEL COM OPENAI (LOGPROBS) · JEV (TYPESAFE)
+
+OBSIDIAN-CEREBRUM-MCP // SERVIDOR MCP REMOTO · TYPESCRIPT
+  Busca semântica e edição segura das notas do meu vault do Obsidian,
+  versionado no Git, para agentes na nuvem. Sem plugin local e sem VPS.
+  INFRA ........ CLOUDFLARE WORKERS · WORKERS AI · VECTORIZE · ACTIONS
+  ESCRITA ...... COMMIT NO GIT, COM TRAVA POR SHA CONTRA SOBRESCRITA
 ```
+
+<a href="https://github.com/PedroRamosPereira/choose-mcp"><img src="https://img.shields.io/badge/CHOOSE--MCP-62F08A?style=flat-square&labelColor=0B0A09&logo=github&logoColor=0B0A09" alt="CHOOSE-MCP" /></a>
+<a href="https://github.com/PedroRamosPereira/obsidian-cerebrum-mcp"><img src="https://img.shields.io/badge/OBSIDIAN--CEREBRUM--MCP-62F08A?style=flat-square&labelColor=0B0A09&logo=github&logoColor=0B0A09" alt="OBSIDIAN-CEREBRUM-MCP" /></a>
 
 ```text
 C:\Users\pedro.ramos> ls .\contato\
